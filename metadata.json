@@ -1,0 +1,7 @@
+{
+  "name": "Stoque+ Matérias Primas",
+  "description": "Sistema de gerenciamento de matérias primas para o depósito G1 da Ybera Paris.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
